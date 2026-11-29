@@ -17,6 +17,7 @@ Regla: subir de a un short por vez; no publicar otro mientras uno está arrancan
 - [x] La carta de Coco (ep17)
 - [x] Galletitas navideñas con Papá Coco (ep18)
 - [ ] El regalo para Tomi (Navidad)
+- [x] ¡Sorpresa para Tomi! (ep29, primer episodio con diálogos para Malena y movimiento con resortes)
 - [x] La luciérnaga perdida (ep19)
 - [x] El tesoro del bosque (ep20)
 - [x] La gran carrera del bosque (ep21)

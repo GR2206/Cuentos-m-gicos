@@ -9,12 +9,12 @@ from short_montage import montage, cli
 def draw(c, t): E.full(c, t)
 
 # (inicio en el short, inicio en el episodio, x de cámara)
-SEGS = [(0.0, 18.0, 900), (4.0, 93.4, 820), (8.0, 97.8, 1150), (13.5, 114.0, 1250), (19.5, 125.5, 1560),
-        (24.0, 134.5, 1300), (31.0, 146.0, 1400), (35.0, 174.5, 960)]
+SEGS = [(0.0, 18.0, 900), (4.0, 93.4, 820), (8.0, 97.8, 1150), (14.9, 114.0, 1250), (20.9, 125.5, 1560),
+        (25.4, 134.5, 1300), (31.3, 146.0, 1400), (35.3, 174.5, 960)]
 TT = [(0, '¡Fiesta sorpresa', 'para Tomi!'), (4.0, '¡Tito infla', 'los globos!'), (8.0, '¡Uy!', '¡Se escapa!'),
-      (13.5, '¡Shh!', '¡Ya viene!'), (19.5, '¿Se dará', 'cuenta?'), (24.0, '¡¡SORPRESA!!', None),
-      (31.0, '¿Todo esto', 'es para mí?'), (35.0, '¡Feliz cumple,', 'Tomi!')]
-STORY = 39.0
+      (14.9, '¡Shh!', '¡Ya viene!'), (20.9, '¿Se dará', 'cuenta?'), (25.4, '¡¡SORPRESA!!', None),
+      (31.3, '¿Todo esto', 'es para mí?'), (35.3, '¡Feliz cumple,', 'Tomi!')]
+STORY = 39.3
 frame, DUR = montage(draw, SEGS, TT, STORY, ('#FF8A80', '#FFD54F'))
 
 def audio(voz=None, out='ep29_short_audio.wav'):
@@ -23,12 +23,18 @@ def audio(voz=None, out='ep29_short_audio.wav'):
     def load(p):
         raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', p, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
         return np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
-    mus, endm = load('ep29_musica.wav'), load('ep21_short_musica.wav')
+    # con voz: se usa el audio del episodio ya narrado (mismos tramos, +5.5 s de la intro)
+    off = 0.0
+    if voz:
+        mus = load(voz); off = 5.5
+    else:
+        mus = load('ep29_musica.wav')
+    endm = load('ep21_short_musica.wav')
     total = int(DUR * SR); bed = np.zeros((total, 2), np.float32); xf = int(0.25 * SR)
     for k, (s0, e0, _) in enumerate(SEGS):
         s1 = SEGS[k + 1][0] if k + 1 < len(SEGS) else STORY
         a, n = int(s0 * SR), int((s1 - s0) * SR) + xf
-        piece = mus[int(e0 * SR): int(e0 * SR) + n].copy()
+        piece = mus[int((e0 + off) * SR): int((e0 + off) * SR) + n].copy()
         if len(piece) < n: piece = np.pad(piece, ((0, n - len(piece)), (0, 0)))
         ramp = np.linspace(0, 1, xf)[:, None]
         if k > 0: piece[:xf] *= ramp

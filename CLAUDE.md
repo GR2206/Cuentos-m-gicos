@@ -10,6 +10,7 @@ Gino se describe como "medio novato": explicarle paso a paso lo que tenga que ha
 - Personajes nuevos: agregarlos a `amigos.py` con el mismo estilo y sumarlos a `ALL` y `COLORS`.
 - Música: siempre original o de dominio público. Nada de personajes, canciones o marcas con copyright (no imitar Peppa Pig ni otros).
 - Historias cortitas, movimientos suaves, pensadas para ver muchas veces.
+- Saltos y resortes SUAVES (pedido de Gino tras el ep. 29): saltitos bajos (≤ 60 px), sin agacharse brusco antes, resortes bien amortiguados (z ≥ 0.7) y aplastado/estirado mínimo. Nada de rebotes exagerados.
 - Video: 1920×1080, 30 fps, H.264 `-crf 18 -preset veryfast -pix_fmt yuv420p`, audio AAC 192k.
 - Tipografía de títulos: Fredoka Bold (`fuentes/Fredoka-Bold.ttf`, licencia OFL). Instalar con
   `mkdir -p ~/.fonts && cp fuentes/Fredoka-Bold.ttf ~/.fonts/ && fc-cache -f` (fontconfig la llama "Fredoka Light").

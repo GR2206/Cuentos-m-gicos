@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Prueba Lemo-Opuscar · Cuentos mágicos de la selva</title>
+<link rel="stylesheet" href="/core/fonts/fonts.css">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{position:absolute;left:0;top:0;display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<canvas id="bg" width="1920" height="1080"></canvas><div id="gl"></div><canvas id="ov" width="1920" height="1080"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { seg, ss, clamp, lerp } from '/core/lib.js';
+
+const DUR = 8; window.DUR = DUR;
+// eventos de sonido (los lee mix.py)
+window.EV = [{t: .3, type: 'whoosh'}, {t: 1.6, type: 'step'}, {t: 2.2, type: 'step'}, {t: 4.4, type: 'pop'}, {t: 4.5, type: 'confetti'}];
+const GROUND = 900;
+const bg = document.getElementById('bg').getContext('2d');
+const ov = document.getElementById('ov').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+const [coco, cocoUp, tito, tomi] = await Promise.all(['img/coco.png', 'img/coco_brazos.png', 'img/tito.png', 'img/tomi.png'].map(load));
+await document.fonts.load('600 120px Fredoka');
+
+// ---- 3D: un regalo que gira y se abre (three.js) ----
+const R = new THREE.WebGLRenderer({antialias: true, alpha: true, preserveDrawingBuffer: true});
+R.setSize(1920, 1080); R.setPixelRatio(1); document.getElementById('gl').appendChild(R.domElement);
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(30, 1920 / 1080, .1, 100); cam.position.set(0, 2.2, 11); cam.lookAt(0, .6, 0);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x88aa55, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(4, 6, 5); scene.add(sun);
+const gift = new THREE.Group(); gift.position.set(0, -1.85, 0); gift.scale.setScalar(.85); scene.add(gift);
+const red = new THREE.MeshStandardMaterial({color: 0xE53935, roughness: .5});
+const gold = new THREE.MeshStandardMaterial({color: 0xFFD600, roughness: .35, metalness: .2});
+const box = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1.3, 1.6), red); box.position.y = .65; gift.add(box);
+[[.3, 1.32, 1.62], [1.62, 1.32, .3]].forEach(([x, y, z]) => { const r = new THREE.Mesh(new THREE.BoxGeometry(x, y, z), gold); r.position.y = .65; gift.add(r); });
+const lidG = new THREE.Group(); lidG.position.set(0, 1.3, 0); gift.add(lidG);
+const lid = new THREE.Mesh(new THREE.BoxGeometry(1.75, .3, 1.75), red); lid.position.y = .15; lidG.add(lid);
+const bow = new THREE.Mesh(new THREE.TorusKnotGeometry(.22, .08, 64, 8), gold); bow.position.y = .45; lidG.add(bow);
+const stars = [];
+for (let k = 0; k < 14; k++) { const m = new THREE.Mesh(new THREE.OctahedronGeometry(.12), new THREE.MeshStandardMaterial({color: [0xFFD600, 0x1E88E5, 0x8E24AA, 0x43A047, 0xFF4081][k % 5], emissive: 0x222222})); m.visible = false; scene.add(m); stars.push(m); }
+
+function sky(t) {
+  const g = bg.createLinearGradient(0, 0, 0, 1080); g.addColorStop(0, '#7FD3F7'); g.addColorStop(1, '#D9F3FF');
+  bg.fillStyle = g; bg.fillRect(0, 0, 1920, 1080);
+  bg.fillStyle = '#A5D6A7'; bg.beginPath(); bg.moveTo(0, 1080);
+  for (let x = 0; x <= 1920; x += 40) bg.lineTo(x, 650 - 60 * Math.sin(x / 380) - 25 * Math.sin(x / 150));
+  bg.lineTo(1920, 1080); bg.fill();
+  bg.fillStyle = '#7CB342'; bg.fillRect(0, GROUND - 30, 1920, 300);
+  bg.strokeStyle = '#558B2F'; bg.lineWidth = 6; bg.beginPath(); bg.moveTo(0, GROUND - 30); bg.lineTo(1920, GROUND - 30); bg.stroke();
+}
+// resorte suave (regla del canal: saltitos bajos, bien amortiguados)
+const soft = (u) => { u = clamp(u, 0, 1); return 1 - Math.exp(-5 * u) * Math.cos(6 * u) * (1 - u); };
+const sprite = (img, x, y, s = 1, tilt = 0) => { ov.save(); ov.translate(x, y); ov.rotate(tilt); ov.scale(s, s); ov.drawImage(img, -img.width / 2, -img.height + 20); ov.restore(); };
+
+window.render = (t) => {
+  sky(t);
+  // regalo 3D
+  gift.rotation.y = t * .6;
+  const open = ss(seg(t, 4.3, 4.9));
+  lidG.position.y = 1.3 + .7 * open; lidG.rotation.z = .5 * open;
+  stars.forEach((m, k) => {
+    const q = t - 4.4 - k * .02; m.visible = q > 0;
+    const a = k / 14 * Math.PI * 2; m.position.set(Math.cos(a) * q * 1.6, 1.6 + q * 2.2 - q * q * .9, Math.sin(a) * q * 1.6); m.rotation.set(q * 3, q * 4, 0);
+  });
+  R.render(scene, cam);
+  ov.clearRect(0, 0, 1920, 1080);
+  // Coco entra (resorte) y da un saltito suave
+  const cx = lerp(-200, 640, soft(seg(t, .3, 2.0)));
+  const hop = Math.sin(Math.PI * clamp((t - 4.5) / .5, 0, 1)) * 50;
+  sprite(t > 4.4 ? cocoUp : coco, cx, GROUND - hop, 1, .05 * Math.sin(Math.PI * seg(t, .3, 2.0)));
+  sprite(tito, lerp(2200, 1560, soft(seg(t, 1.2, 3.0))), GROUND);
+  sprite(tomi, lerp(2100, 1270, soft(seg(t, 1.5, 3.6))), GROUND + 10);
+  // título
+  const s = ss(seg(t, 4.6, 5.2));
+  if (s > 0) {
+    ov.save(); ov.translate(960, 220); ov.scale(s, s); ov.font = '600 130px Fredoka'; ov.textAlign = 'center';
+    ov.lineWidth = 18; ov.strokeStyle = '#3B2314'; ov.strokeText('¡Feliz cumple!', 0, 0); ov.fillStyle = '#FFD600'; ov.fillText('¡Feliz cumple!', 0, 0); ov.restore();
+  }
+};
+window.TEXTS = (t) => t > 5.2 ? [{id: 'titulo', text: '¡Feliz cumple!', x0: 500, y0: 100, x1: 1420, y1: 260}] : [];
+window.READY = true;
+</script></body></html>

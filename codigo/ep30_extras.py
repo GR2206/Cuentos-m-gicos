@@ -9,12 +9,12 @@ from short_montage import montage, cli
 def draw(c, t): E.full(c, t)
 
 # (inicio en el short, inicio en el episodio, x de cámara)
-SEGS = [(0.0, 13.3, 900), (4.4, 22.5, 1000), (8.4, 41.5, 1250), (13.0, 51.5, 1150), (19.5, 66.5, 620),
-        (24.0, 75.2, 620), (29.0, 99.5, 1000), (34.0, 120.0, 900), (37.0, 144.8, 600)]
-TT = [(0, '¡Tito tiene', 'hipo!'), (4.4, '¿Cómo', 'se quita?'), (8.4, '¡Agüita!', None), (13.0, '¡Hip!', '¡Una fuente!'),
-      (19.5, '¡Un susto!', None), (24.0, '¡Buuu!', None), (29.0, 'Respirá', 'despacito...'), (34.0, '¡Se fue!', None),
-      (37.0, '¿Y ahora?', '¡Coco!')]
-STORY = 41.5
+# tramos elegidos para que ninguna frase de Malena quede cortada
+SEGS = [(0.0, 13.3, 900), (4.0, 22.5, 1000), (7.0, 41.5, 1250), (10.4, 51.5, 1150), (15.1, 66.5, 620),
+        (18.7, 75.2, 620), (27.5, 115.5, 1000), (35.5, 144.8, 600)]
+TT = [(0, '¡Tito tiene', 'hipo!'), (4.0, '¿Cómo', 'se quita?'), (7.0, '¡Agüita!', None), (10.4, '¡Hip!', '¡Una fuente!'),
+      (15.1, '¡Un susto!', None), (18.7, '¡Buuu!', None), (27.5, '¿Se fue', 'el hipo?'), (35.5, '¿Y ahora?', '¡Coco!')]
+STORY = 42.7
 frame, DUR = montage(draw, SEGS, TT, STORY, ('#81D4FA', '#C5E1A5'))
 
 def audio(voz=None, out='ep30_short_audio.wav'):

@@ -270,12 +270,14 @@ def full(c, t):
     c.restore(); overlay(c, t)
 
 def guion():
-    out = ['GUION PARA MALENA — ¡Tito tiene hipo!',
-           'Leelo todo en un solo audio, dejando 1 segundo de silencio entre cada línea.',
-           'Voces: Tito tímido y grandote (cada "¡hip!" cortito y gracioso), Coco alegre, Lola cantarina,',
-           'Pipa atenta, Tomi lento y tranquilo. "Todos" = con mucha emoción.', '']
-    for _, _, who, txt in DIALOGO: out.append(f'{who}: {txt}')
-    return '\n'.join(out) + '\n'
+    """Dos partes: quién dice cada frase (para Gino) y el TEXTO PARA PEGAR en ElevenLabs, SIN nombres
+    (si se pegan los nombres, Malena los lee en voz alta)."""
+    out = ['GUION PARA MALENA — ¡Tito tiene hipo!', '',
+           '1) QUIÉN HABLA (solo para que sepas; NO lo pegues en ElevenLabs):']
+    for _, _, who, txt in DIALOGO: out.append(f'   {who}: {txt}')
+    out += ['', '2) TEXTO PARA PEGAR EN ELEVENLABS (copiá desde acá hasta el final; deja una línea vacía entre frases):', '']
+    for _, _, _, txt in DIALOGO: out += [txt, '']
+    return '\n'.join(out)
 
 if __name__ == '__main__':
     args = sys.argv[1:]

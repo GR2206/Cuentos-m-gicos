@@ -1,37 +1,101 @@
 GUION PARA MALENA — ¡Sorpresa para Tomi!
-Leelo todo en un solo audio, dejando 1 segundo de silencio entre cada línea.
-Cambiá un poquito la voz para cada amigo: Coco alegre y apurado, Tomi lento y tranquilo, Lola cantarina,
-Tito tímido y grandote, Pipa atenta. "Todos" = con mucha emoción.
 
-Narradora: Hoy es un día muy especial en la selva... ¡es el cumpleaños de Tomi!
-Coco: ¡Amigos, amigos! ¡Hoy Tomi cumple años!
-Lola: ¡Hagamos una fiesta sorpresa!
-Pipa: ¡Sí! Pero Tomi no se tiene que enterar.
-Tito: Yo inflo los globos con mi trompa.
-Pipa: Y yo cuelgo la guirnalda, ¡que llego bien alto!
-Lola: ¡Y yo preparo una canción!
-Coco: ¿Y quién se queda con Tomi?
-Coco: Está bien... ¡voy yo!
-Narradora: Coco fue a buscar a Tomi, que caminaba despacito, como siempre.
-Coco: ¡Hola, Tomi! ¿Vamos a pasear?
-Tomi: Bueno... pero despacito, ¿eh?
-Narradora: Coco tenía tantas ganas de que llegara la fiesta, ¡que no se podía quedar quieto!
-Tomi: ¿Por qué tanto apuro, Coco?
-Coco: ¡Por nada! ¡Por nada!
-Narradora: Mientras tanto, en el claro, los amigos preparaban todo.
-Tito: ¡Uno, dos... y tres!
-Tito: ¡Uy, se me escapa!
-Pipa: ¡Lo tengo! Para eso tengo el cuello largo.
-Narradora: Y Mamá Coco trajo una torta de bananas, ¡con velitas!
-Pipa: ¡Shh! ¡Ya vienen! ¡Todos a esconderse!
-Tomi: Escucho ruidos... ¿qué es eso?
-Coco: ¡Son los pajaritos! Tomi... cerrá los ojitos.
-Tomi: ¿Ya puedo abrirlos?
-Coco: ¡Ahora sí!
-Todos: ¡¡Sorpresa!!
-Narradora: Tomi se asustó tanto... ¡que se escondió en su caparazón!
-Tomi: ¿Todo esto... es para mí?
-Todos: ¡Feliz cumpleaños, Tomi!
-Narradora: Lola cantó la canción del cumple, y todos aplaudieron.
-Tomi: ¡Gracias, amigos! ¡Es el mejor cumpleaños!
-Narradora: Porque lo más lindo de un cumpleaños... es festejarlo con los amigos.
+1) QUIÉN HABLA (solo para que sepas; NO lo pegues en ElevenLabs):
+   Narradora: Hoy es un día muy especial en la selva... ¡es el cumpleaños de Tomi!
+   Coco: ¡Amigos, amigos! ¡Hoy Tomi cumple años!
+   Lola: ¡Hagamos una fiesta sorpresa!
+   Pipa: ¡Sí! Pero Tomi no se tiene que enterar.
+   Tito: Yo inflo los globos con mi trompa.
+   Pipa: Y yo cuelgo la guirnalda, ¡que llego bien alto!
+   Lola: ¡Y yo preparo una canción!
+   Coco: ¿Y quién se queda con Tomi?
+   Coco: Está bien... ¡voy yo!
+   Narradora: Coco fue a buscar a Tomi, que caminaba despacito, como siempre.
+   Coco: ¡Hola, Tomi! ¿Vamos a pasear?
+   Tomi: Bueno... pero despacito, ¿eh?
+   Narradora: Coco tenía tantas ganas de que llegara la fiesta, ¡que no se podía quedar quieto!
+   Tomi: ¿Por qué tanto apuro, Coco?
+   Coco: ¡Por nada! ¡Por nada!
+   Narradora: Mientras tanto, en el claro, los amigos preparaban todo.
+   Tito: ¡Uno, dos... y tres!
+   Tito: ¡Uy, se me escapa!
+   Pipa: ¡Lo tengo! Para eso tengo el cuello largo.
+   Narradora: Y Mamá Coco trajo una torta de bananas, ¡con velitas!
+   Pipa: ¡Shh! ¡Ya vienen! ¡Todos a esconderse!
+   Tomi: Escucho ruidos... ¿qué es eso?
+   Coco: ¡Son los pajaritos! Tomi... cerrá los ojitos.
+   Tomi: ¿Ya puedo abrirlos?
+   Coco: ¡Ahora sí!
+   Todos: ¡¡Sorpresa!!
+   Narradora: Tomi se asustó tanto... ¡que se escondió en su caparazón!
+   Tomi: ¿Todo esto... es para mí?
+   Todos: ¡Feliz cumpleaños, Tomi!
+   Narradora: Lola cantó la canción del cumple, y todos aplaudieron.
+   Tomi: ¡Gracias, amigos! ¡Es el mejor cumpleaños!
+   Narradora: Porque lo más lindo de un cumpleaños... es festejarlo con los amigos.
+
+2) TEXTO PARA PEGAR EN ELEVENLABS (copiá desde acá hasta el final; deja una línea vacía entre frases):
+
+Hoy es un día muy especial en la selva... ¡es el cumpleaños de Tomi!
+
+¡Amigos, amigos! ¡Hoy Tomi cumple años!
+
+¡Hagamos una fiesta sorpresa!
+
+¡Sí! Pero Tomi no se tiene que enterar.
+
+Yo inflo los globos con mi trompa.
+
+Y yo cuelgo la guirnalda, ¡que llego bien alto!
+
+¡Y yo preparo una canción!
+
+¿Y quién se queda con Tomi?
+
+Está bien... ¡voy yo!
+
+Coco fue a buscar a Tomi, que caminaba despacito, como siempre.
+
+¡Hola, Tomi! ¿Vamos a pasear?
+
+Bueno... pero despacito, ¿eh?
+
+Coco tenía tantas ganas de que llegara la fiesta, ¡que no se podía quedar quieto!
+
+¿Por qué tanto apuro, Coco?
+
+¡Por nada! ¡Por nada!
+
+Mientras tanto, en el claro, los amigos preparaban todo.
+
+¡Uno, dos... y tres!
+
+¡Uy, se me escapa!
+
+¡Lo tengo! Para eso tengo el cuello largo.
+
+Y Mamá Coco trajo una torta de bananas, ¡con velitas!
+
+¡Shh! ¡Ya vienen! ¡Todos a esconderse!
+
+Escucho ruidos... ¿qué es eso?
+
+¡Son los pajaritos! Tomi... cerrá los ojitos.
+
+¿Ya puedo abrirlos?
+
+¡Ahora sí!
+
+¡¡Sorpresa!!
+
+Tomi se asustó tanto... ¡que se escondió en su caparazón!
+
+¿Todo esto... es para mí?
+
+¡Feliz cumpleaños, Tomi!
+
+Lola cantó la canción del cumple, y todos aplaudieron.
+
+¡Gracias, amigos! ¡Es el mejor cumpleaños!
+
+Porque lo más lindo de un cumpleaños... es festejarlo con los amigos.

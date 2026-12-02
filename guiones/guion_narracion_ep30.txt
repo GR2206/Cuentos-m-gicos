@@ -1,32 +1,86 @@
 GUION PARA MALENA — ¡Tito tiene hipo!
-Leelo todo en un solo audio, dejando 1 segundo de silencio entre cada línea.
-Voces: Tito tímido y grandote (cada "¡hip!" cortito y gracioso), Coco alegre, Lola cantarina,
-Pipa atenta, Tomi lento y tranquilo. "Todos" = con mucha emoción.
 
-Narradora: Una mañana tranquila en la selva, Tito jugaba con sus amigos, cuando de pronto...
-Tito: ¡Hip! ¡Ay, no! ¡Tengo hipo! ¡Hip!
-Coco: ¡Tito tiene hipo!
-Lola: ¡Yo sé cómo se quita! ¡Cantando!
-Tito: La, la, la... ¡hip!
-Lola: Mmm... no funcionó.
-Pipa: ¡Probá tomar agüita del charco, despacito!
-Tito: Glu, glu, glu... ¡hip!
-Narradora: ¡Y el agua salió volando como una fuente! Todos quedaron mojaditos.
-Pipa: ¡Ja, ja! ¡Nos mojaste a todos!
-Coco: ¡Ya sé! Dicen que el hipo se va con un susto.
-Coco: ¡Buuu!
-Tito: Ji, ji. Coco, te vi detrás del arbusto... ¡hip!
-Coco: ¡Uf! Tampoco funcionó.
-Narradora: Entonces llegó Tomi, despacito, como siempre.
-Tomi: Tito, cerrá los ojitos y respirá conmigo, despacito.
-Tomi: Tomamos aire... uno, dos, tres... y lo soltamos... despacito.
-Narradora: Tito respiró una vez... y otra vez... muy tranquilo.
-Lola: ¿Y? ¿Y? ¿Se fue?
-Tito: Se fue... ¡se me fue el hipo!
-Todos: ¡Bieeen!
-Tito: ¡Gracias, Tomi! ¡Gracias, amigos!
-Tomi: Cuando algo nos pasa, lo mejor es calmarse y respirar.
-Narradora: Y justo cuando todos se reían...
-Coco: ¡Hip!
-Todos: ¡Ja, ja, ja! ¡A respirar, Coco!
-Narradora: Y así, respirando despacito, los amigos aprendieron a calmarse.
+1) QUIÉN HABLA (solo para que sepas; NO lo pegues en ElevenLabs):
+   Narradora: Una mañana tranquila en la selva, Tito jugaba con sus amigos, cuando de pronto...
+   Tito: ¡Hip! ¡Ay, no! ¡Tengo hipo! ¡Hip!
+   Coco: ¡Tito tiene hipo!
+   Lola: ¡Yo sé cómo se quita! ¡Cantando!
+   Tito: La, la, la... ¡hip!
+   Lola: Mmm... no funcionó.
+   Pipa: ¡Probá tomar agüita del charco, despacito!
+   Tito: Glu, glu, glu... ¡hip!
+   Narradora: ¡Y el agua salió volando como una fuente! Todos quedaron mojaditos.
+   Pipa: ¡Ja, ja! ¡Nos mojaste a todos!
+   Coco: ¡Ya sé! Dicen que el hipo se va con un susto.
+   Coco: ¡Buuu!
+   Tito: Ji, ji. Coco, te vi detrás del arbusto... ¡hip!
+   Coco: ¡Uf! Tampoco funcionó.
+   Narradora: Entonces llegó Tomi, despacito, como siempre.
+   Tomi: Tito, cerrá los ojitos y respirá conmigo, despacito.
+   Tomi: Tomamos aire... uno, dos, tres... y lo soltamos... despacito.
+   Narradora: Tito respiró una vez... y otra vez... muy tranquilo.
+   Lola: ¿Y? ¿Y? ¿Se fue?
+   Tito: Se fue... ¡se me fue el hipo!
+   Todos: ¡Bieeen!
+   Tito: ¡Gracias, Tomi! ¡Gracias, amigos!
+   Tomi: Cuando algo nos pasa, lo mejor es calmarse y respirar.
+   Narradora: Y justo cuando todos se reían...
+   Coco: ¡Hip!
+   Todos: ¡Ja, ja, ja! ¡A respirar, Coco!
+   Narradora: Y así, respirando despacito, los amigos aprendieron a calmarse.
+
+2) TEXTO PARA PEGAR EN ELEVENLABS (copiá desde acá hasta el final; deja una línea vacía entre frases):
+
+Una mañana tranquila en la selva, Tito jugaba con sus amigos, cuando de pronto...
+
+¡Hip! ¡Ay, no! ¡Tengo hipo! ¡Hip!
+
+¡Tito tiene hipo!
+
+¡Yo sé cómo se quita! ¡Cantando!
+
+La, la, la... ¡hip!
+
+Mmm... no funcionó.
+
+¡Probá tomar agüita del charco, despacito!
+
+Glu, glu, glu... ¡hip!
+
+¡Y el agua salió volando como una fuente! Todos quedaron mojaditos.
+
+¡Ja, ja! ¡Nos mojaste a todos!
+
+¡Ya sé! Dicen que el hipo se va con un susto.
+
+¡Buuu!
+
+Ji, ji. Coco, te vi detrás del arbusto... ¡hip!
+
+¡Uf! Tampoco funcionó.
+
+Entonces llegó Tomi, despacito, como siempre.
+
+Tito, cerrá los ojitos y respirá conmigo, despacito.
+
+Tomamos aire... uno, dos, tres... y lo soltamos... despacito.
+
+Tito respiró una vez... y otra vez... muy tranquilo.
+
+¿Y? ¿Y? ¿Se fue?
+
+Se fue... ¡se me fue el hipo!
+
+¡Bieeen!
+
+¡Gracias, Tomi! ¡Gracias, amigos!
+
+Cuando algo nos pasa, lo mejor es calmarse y respirar.
+
+Y justo cuando todos se reían...
+
+¡Hip!
+
+¡Ja, ja, ja! ¡A respirar, Coco!
+
+Y así, respirando despacito, los amigos aprendieron a calmarse.

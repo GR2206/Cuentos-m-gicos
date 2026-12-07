@@ -10,12 +10,12 @@ def draw(c, t): E.full(c, t)
 
 # (inicio en el short, inicio en el episodio, x de cámara)
 # tramos elegidos para que ninguna frase de Malena quede cortada (se ajustan cuando llega la voz)
-SEGS = [(0.0, 22.5, 600), (4.0, 27.0, 1100), (9.0, 37.0, 800), (12.0, 41.0, 1500), (16.0, 51.0, 900),
-        (20.0, 61.0, 1250), (24.0, 87.5, 700), (28.5, 95.0, 1100), (34.0, 118.5, 800), (38.0, 143.0, 1000)]
-TT = [(0, '¡El barquito', 'de Coco!'), (4.0, '¡Uy!', '¡El viento!'), (9.0, '¡Mi barquito!', None), (12.0, '¿Quién', 'llega?'),
-      (16.0, '¿Con la', 'trompa?'), (20.0, '¿Volando?', None), (24.0, '¡Yo sé', 'nadar!'), (28.5, '¡Vamos,', 'Tomi!'),
-      (34.0, '¡Lo logró!', None), (38.0, '¡Todos', 'juntos!')]
-STORY = 42.0
+SEGS = [(0.0, 22.5, 600), (4.0, 26.8, 1100), (8.0, 37.0, 800), (11.0, 41.0, 1500), (15.0, 51.0, 900),
+        (19.0, 61.0, 1250), (28.0, 87.5, 700), (31.0, 95.0, 1100), (36.0, 118.5, 800), (39.5, 137.5, 1000)]
+TT = [(0, '¡El barquito', 'de Coco!'), (4.0, '¡Uy!', '¡El viento!'), (8.0, '¡Mi barquito!', None), (11.0, '¿Quién', 'llega?'),
+      (15.0, '¿Con la', 'trompa?'), (19.0, '¿Volando?', None), (28.0, '¡Yo sé', 'nadar!'), (31.0, '¡Vamos,', 'Tomi!'),
+      (36.0, '¡Lo logró!', None), (39.5, '¡Todos', 'juntos!')]
+STORY = 43.5
 frame, DUR = montage(draw, SEGS, TT, STORY, ('#81D4FA', '#A5D6A7'))
 
 def audio(voz=None, out='ep31_short_audio.wav'):

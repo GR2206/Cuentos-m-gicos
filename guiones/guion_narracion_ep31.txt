@@ -1,0 +1,75 @@
+GUION PARA MALENA — ¡El barquito de Coco!
+
+1) QUIÉN HABLA (solo para que sepas; NO lo pegues en ElevenLabs):
+   Narradora: Una tarde de sol, Coco encontró una hoja grande y redonda junto al charco.
+   Coco: ¡Ya sé! ¡Voy a hacer un barquito!
+   Narradora: Le puso una ramita de mástil... y una florcita de vela.
+   Coco: ¡A navegar, barquito!
+   Narradora: Pero de pronto sopló el viento... ¡y el barquito se fue al medio del charco!
+   Coco: ¡Oh, no! ¡Mi barquito!
+   Pipa: ¡Yo te ayudo! ¡Tengo el cuello largo!
+   Pipa: ¡Uy! No llego...
+   Tito: ¡Probemos con mi trompa!
+   Tito: Mmm... tampoco llego.
+   Lola: ¡Yo vuelo y lo traigo!
+   Lola: ¡Uf! ¡Pesa mucho para mí!
+   Narradora: Los amigos estaban tristes... cuando llegó Tomi, despacito, como siempre.
+   Tomi: ¿Qué pasa, amigos?
+   Coco: ¡Mi barquito está en el medio del charco!
+   Tomi: No se preocupen. ¡Yo sé nadar!
+   Narradora: Tomi se metió al agua y nadó, despacito pero seguro, hasta el barquito.
+   Narradora: Y lo empujó con su naricita hasta la orilla.
+   Coco: ¡Gracias, Tomi! ¡Sos el mejor nadador!
+   Tomi: En la tierra soy lento... ¡pero en el agua soy rapidito!
+   Narradora: Cada amigo es bueno en algo distinto. ¡Y juntos siempre encuentran la solución!
+   Coco: ¡Ahora naveguemos todos juntos!
+   Narradora: Y así, el barquito de Coco navegó toda la tarde, con todos sus amigos.
+
+2) TEXTO PARA PEGAR EN ELEVENLABS (desde acá hasta el final).
+   Lo que está entre [corchetes] NO se lee: es cómo decirlo. Dejá la línea vacía entre frases.
+
+[warm] Una tarde de sol, Coco encontró una hoja grande y redonda junto al charco.
+
+[excited] ¡Ya sé! ¡Voy a hacer un barquito!
+
+[softly] Le puso una ramita de mástil... y una florcita de vela.
+
+[cheerfully] ¡A navegar, barquito!
+
+[surprised] Pero de pronto sopló el viento... ¡y el barquito se fue al medio del charco!
+
+[worried] ¡Oh, no! ¡Mi barquito!
+
+[confident] ¡Yo te ayudo! ¡Tengo el cuello largo!
+
+[disappointed] ¡Uy! No llego...
+
+[shy] ¡Probemos con mi trompa!
+
+[sad] Mmm... tampoco llego.
+
+[excited] ¡Yo vuelo y lo traigo!
+
+[tired] ¡Uf! ¡Pesa mucho para mí!
+
+[gently] Los amigos estaban tristes... cuando llegó Tomi, despacito, como siempre.
+
+[calmly] ¿Qué pasa, amigos?
+
+[sad] ¡Mi barquito está en el medio del charco!
+
+[warmly] No se preocupen. ¡Yo sé nadar!
+
+[curious] Tomi se metió al agua y nadó, despacito pero seguro, hasta el barquito.
+
+[happy] Y lo empujó con su naricita hasta la orilla.
+
+[joyful] ¡Gracias, Tomi! ¡Sos el mejor nadador!
+
+[laughs] En la tierra soy lento... ¡pero en el agua soy rapidito!
+
+[warm] Cada amigo es bueno en algo distinto. ¡Y juntos siempre encuentran la solución!
+
+[excited] ¡Ahora naveguemos todos juntos!
+
+[softly] Y así, el barquito de Coco navegó toda la tarde, con todos sus amigos.

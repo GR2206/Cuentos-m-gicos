@@ -1,0 +1,69 @@
+GUION PARA MALENA — ¿Dónde termina el arcoíris?
+
+1) QUIÉN HABLA (solo para que sepas; NO lo pegues en ElevenLabs):
+   Narradora: Después de la lluvia, el cielo de la selva se llenó de colores.
+   Coco: ¡Miren, amigos! ¡Un arcoíris!
+   Lola: Dicen que donde termina el arcoíris... ¡hay un tesoro escondido!
+   Pipa: ¡Desde acá arriba lo veo! ¡Termina detrás de aquella colina!
+   Coco: ¡Vamos a buscarlo!
+   Tomi: Espérenme... yo camino despacito.
+   Tito: ¡Subite a mi espalda, Tomi! Yo te llevo.
+   Narradora: Y así salieron todos juntos, rumbo a la colina del arcoíris.
+   Narradora: Pero para llegar, tenían que cruzar el puentecito del arroyo.
+   Coco: ¡Yo paso primero!
+   Pipa: ¡Ahora yo! ¡Es fácil!
+   Tito: Ay... ¿y si el puente se rompe? Soy muy grandote.
+   Coco: ¡Vos podés, Tito! Pasá despacito, nosotros te esperamos.
+   Tito: ¡Lo logré! ¡Crucé el puente!
+   Narradora: Caminaron y caminaron... pero cada vez que se acercaban, el arcoíris parecía estar más lejos.
+   Pipa: ¡Sigue estando lejísimos!
+   Coco: Entonces... ¿no vamos a encontrar el tesoro?
+   Tomi: Pensemos, amigos. Hoy cruzamos el arroyo, nos ayudamos y nos animamos...
+   Tomi: ¿No les parece que ese es el mejor tesoro?
+   Lola: ¡Sí! ¡Una aventura todos juntos!
+   Narradora: Y esa tarde, los amigos descubrieron que el tesoro más lindo... es tenerse unos a otros.
+
+2) TEXTO PARA PEGAR EN ELEVENLABS (desde acá hasta el final).
+   Lo que está entre [corchetes] NO se lee: es cómo decirlo. Dejá la línea vacía entre frases.
+
+[softly] Después de la lluvia, el cielo de la selva se llenó de colores.
+
+[excited] ¡Miren, amigos! ¡Un arcoíris!
+
+[mysterious] Dicen que donde termina el arcoíris... ¡hay un tesoro escondido!
+
+[excited] ¡Desde acá arriba lo veo! ¡Termina detrás de aquella colina!
+
+[cheerfully] ¡Vamos a buscarlo!
+
+[calmly] Espérenme... yo camino despacito.
+
+[warmly] ¡Subite a mi espalda, Tomi! Yo te llevo.
+
+[curious] Y así salieron todos juntos, rumbo a la colina del arcoíris.
+
+[softly] Pero para llegar, tenían que cruzar el puentecito del arroyo.
+
+[cheerfully] ¡Yo paso primero!
+
+[happy] ¡Ahora yo! ¡Es fácil!
+
+[nervous] Ay... ¿y si el puente se rompe? Soy muy grandote.
+
+[encouraging] ¡Vos podés, Tito! Pasá despacito, nosotros te esperamos.
+
+[proud] ¡Lo logré! ¡Crucé el puente!
+
+[gently] Caminaron y caminaron... pero cada vez que se acercaban, el arcoíris parecía estar más lejos.
+
+[tired] ¡Sigue estando lejísimos!
+
+[sad] Entonces... ¿no vamos a encontrar el tesoro?
+
+[wise] Pensemos, amigos. Hoy cruzamos el arroyo, nos ayudamos y nos animamos...
+
+[warmly] ¿No les parece que ese es el mejor tesoro?
+
+[joyful] ¡Sí! ¡Una aventura todos juntos!
+
+[warm] Y esa tarde, los amigos descubrieron que el tesoro más lindo... es tenerse unos a otros.

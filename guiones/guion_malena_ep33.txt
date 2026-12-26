@@ -1,0 +1,80 @@
+GUION PARA MALENA — ¡La pelota de Coco!
+
+1) QUIÉN HABLA (solo para que sepas; NO lo pegues en ElevenLabs):
+   Narradora: Una tarde soleada, Coco estrenaba su pelota nueva, de muchos colores.
+   Coco: ¡Miren mi pelota nueva! ¡Juguemos, Tito!
+   Tito: ¡Sí! ¡Pasámela, Coco!
+   Narradora: Pero Coco pateó tan fuerte, tan fuerte, que la pelota voló... ¡y quedó trabada en el árbol!
+   Coco: ¡Oh, no! ¡Mi pelota!
+   Coco: ¡Yo la bajo! ¡Saltando!
+   Coco: Uf... está muy alto.
+   Lola: ¡Yo vuelo y la empujo con el piquito!
+   Lola: ¡Uy! ¡Está muy trabada!
+   Pipa: ¡Yo tengo el cuello más largo de la selva!
+   Pipa: ¡Casi... casi! ¡No llego!
+   Tito: Y yo, con la trompa, tampoco alcanzo.
+   Narradora: Los amigos se pusieron tristes... hasta que llegó Tomi, despacito, como siempre.
+   Tomi: Solos no llegamos... pero ¿y si lo intentamos todos juntos?
+   Todos: ¡Todos juntos!
+   Narradora: Tito se agachó, y Coco se subió a su lomo, bien arriba.
+   Coco: ¡La toco! ¡Pero no sale!
+   Coco: ¡Lola, ayudame! ¡Empujemos juntos!
+   Narradora: ¡Y la pelota cayó... justito arriba de Tomi!
+   Tomi: ¡Ay, qué susto! Ji, ji, ji.
+   Coco: ¡Bajamos la pelota!
+   Todos: ¡Bieeen!
+   Coco: ¡Gracias, amigos! ¡Ahora juguemos todos juntos!
+   Tomi: Lo que uno solo no puede... ¡entre todos sí se puede!
+   Narradora: Y así, los amigos jugaron a la pelota toda la tarde... ¡pero bien bajito!
+
+2) TEXTO PARA PEGAR EN ELEVENLABS (voz Malena, eleven v4; copiá desde acá hasta el final):
+
+[tono dulce de cuento, tranquilo] Una tarde soleada, Coco estrenaba su pelota nueva, de muchos colores. [pausa larga]
+
+[alegre, orgulloso] ¡Miren mi pelota nueva! ¡Juguemos, Tito! [pausa larga]
+
+[entusiasmado] ¡Sí! ¡Pasámela, Coco! [pausa larga]
+
+[con suspenso, acelerando] Pero Coco pateó tan fuerte, tan fuerte, que la pelota voló... [sorprendida] ¡y quedó trabada en el árbol! [pausa larga]
+
+[preocupado] ¡Oh, no! ¡Mi pelota! [pausa larga]
+
+[decidido] ¡Yo la bajo! ¡Saltando! [pausa larga]
+
+[cansado, suspira] Uf... está muy alto. [pausa larga]
+
+[aguda, charlatana] ¡Yo vuelo y la empujo con el piquito! [pausa larga]
+
+[esforzándose] ¡Uy! ¡Está muy trabada! [pausa larga]
+
+[orgullosa, alegre] ¡Yo tengo el cuello más largo de la selva! [pausa larga]
+
+[estirándose, con esfuerzo] ¡Casi... casi! ¡No llego! [pausa larga]
+
+[tímido, bajito] Y yo, con la trompa, tampoco alcanzo. [pausa larga]
+
+[triste] Los amigos se pusieron tristes... [tierno, despacio] hasta que llegó Tomi, despacito, como siempre. [pausa larga]
+
+[lento y sabio, tranquilo] Solos no llegamos... pero ¿y si lo intentamos todos juntos? [pausa larga]
+
+[todos a la vez, con alegría] ¡Todos juntos! [pausa larga]
+
+[narrando, animada] Tito se agachó, y Coco se subió a su lomo, bien arriba. [pausa larga]
+
+[esforzándose] ¡La toco! ¡Pero no sale! [pausa larga]
+
+[pidiendo ayuda, entusiasmado] ¡Lola, ayudame! ¡Empujemos juntos! [pausa larga]
+
+[con emoción] ¡Y la pelota cayó... [riéndose] justito arriba de Tomi! [pausa larga]
+
+[sorprendida, después se ríe bajito] ¡Ay, qué susto! Ji, ji, ji. [pausa larga]
+
+[feliz, gritando] ¡Bajamos la pelota! [pausa larga]
+
+[todos, festejando] ¡Bieeen! [pausa larga]
+
+[agradecido, alegre] ¡Gracias, amigos! ¡Ahora juguemos todos juntos! [pausa larga]
+
+[sabio, cálido] Lo que uno solo no puede... ¡entre todos sí se puede! [pausa larga]
+
+[cálido, cerrando el cuento, sonriendo] Y así, los amigos jugaron a la pelota toda la tarde... ¡pero bien bajito! [pausa larga]
